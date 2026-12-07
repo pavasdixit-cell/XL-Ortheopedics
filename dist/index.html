@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#20283a">
+  <meta name="description" content="Browse XL Orthopaedics implants and instrument sets, review available variants, and contact the team through WhatsApp, email or phone.">
+  <title>XL Orthopaedics | Implants & Instruments Catalogue</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#catalog">Skip to catalogue</a>
+
+  <div class="notice-bar">Complete implants and instruments catalogue · Direct support through WhatsApp, email and phone</div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="XL Orthopaedics home">
+      <span class="brand-mark"><span></span></span>
+      <span><strong>XL</strong><small>ORTHOPAEDICS</small></span>
+    </a>
+    <nav aria-label="Primary navigation">
+      <a href="#catalog">Products</a>
+      <a href="#how-it-works">How enquiries work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="button button-ghost install-button" id="installButton" hidden>Install app</button>
+      <a class="contact-button" href="https://wa.me/919839020190?text=Hello%20XL%20Orthopaedics%2C%20I%20would%20like%20to%20seek%20more%20information%20or%20ask%20a%20query%20regarding%20your%20orthopaedic%20implants%20and%20instruments.%20Please%20assist%20me." target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">ORTHOPAEDIC IMPLANTS & INSTRUMENTS</span>
+        <h1>Find the right product. Review every available detail.</h1>
+        <p>Explore the complete XL Orthopaedics catalogue in one searchable platform, then continue directly with the team through WhatsApp, email or phone.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#catalog">Browse products</a>
+          <a class="button button-secondary" href="https://wa.me/919839020190?text=Hello%20XL%20Orthopaedics%2C%20I%20would%20like%20to%20seek%20more%20information%20or%20ask%20a%20query%20regarding%20your%20orthopaedic%20implants%20and%20instruments.%20Please%20assist%20me." target="_blank" rel="noopener">Chat on WhatsApp</a>
+        </div>
+        <dl class="stats" aria-label="Catalogue statistics">
+          <div><dt>105</dt><dd>product sheets</dd></div>
+          <div><dt>914</dt><dd>implant configurations</dd></div>
+          <div><dt>22</dt><dd>instrument sheets</dd></div>
+        </dl>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-ring"></div>
+        <article class="floating-card card-one">
+          <span>IMPLANTS</span>
+          <img src="assets/products/implant-002-cortical-screw-3-5-mm.webp" alt="">
+          <strong>Variant-level details</strong>
+        </article>
+        <article class="floating-card card-two">
+          <span>INSTRUMENTS</span>
+          <img src="assets/products/instrument-002-k-nail-instruments-set.webp" alt="">
+          <strong>Searchable set sheets</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Platform benefits">
+      <div><span>01</span><p><strong>Catalogue accurate</strong>Product data comes from the supplied XL catalogues.</p></div>
+      <div><span>02</span><p><strong>Variant specific</strong>Select the exact item code and size when available.</p></div>
+      <div><span>03</span><p><strong>Direct support</strong>Continue with the team through WhatsApp, email or phone.</p></div>
+    </section>
+
+    <section class="catalog-section" id="catalog">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">PRODUCT CATALOGUE</span>
+          <h2>Browse the complete range</h2>
+        </div>
+        <p>Search by instrument name, implant type, item code or size.</p>
+      </div>
+
+      <div class="catalog-toolbar">
+        <label class="search-box">
+          <span class="sr-only">Search catalogue</span>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m21 21-4.3-4.3m2.3-5.2a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Z"/></svg>
+          <input id="searchInput" type="search" placeholder="Search products, item codes or sizes…" autocomplete="off">
+        </label>
+        <label class="sort-box">Sort
+          <select id="sortSelect">
+            <option value="featured">Featured</option>
+            <option value="az">Name A–Z</option>
+            <option value="category">Category</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="category-chips" id="categoryChips" aria-label="Product categories"></div>
+
+      <div class="results-row">
+        <p id="resultCount" aria-live="polite">Loading catalogue…</p>
+        <button class="text-button" id="clearFilters" hidden>Clear filters</button>
+      </div>
+
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <div class="empty-state" id="emptyState" hidden>
+        <div class="empty-icon">XL</div>
+        <h3>No matching products</h3>
+        <p>Try another product name, item code, size or category.</p>
+      </div>
+      <div class="load-more-wrap"><button class="button button-secondary" id="loadMore" hidden>Load more products</button></div>
+    </section>
+
+    <section class="ordering-section" id="how-it-works">
+      <div class="section-heading inverse">
+        <div><span class="eyebrow">ENQUIRIES</span><h2>From catalogue details to direct support</h2></div>
+        <p>Move from catalogue research to a direct conversation with the product details included.</p>
+      </div>
+      <ol class="steps">
+        <li><span>01</span><h3>Search the range</h3><p>Find a product by instrument name, implant type, item code or size.</p></li>
+        <li><span>02</span><h3>Review the details</h3><p>Open the product sheet and select the exact configuration where available.</p></li>
+        <li><span>03</span><h3>Contact the team</h3><p>Continue through WhatsApp, email or phone with the product already identified.</p></li>
+      </ol>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div>
+        <span class="eyebrow">XL ORTHOPAEDICS</span>
+        <h2>Need help identifying an instrument?</h2>
+        <p>Add the closest matching product sheet to your request and describe the labelled instrument in the notes. The team can confirm the exact configuration.</p>
+        <div class="contact-actions">
+          <a class="button button-primary" href="https://wa.me/919839020190?text=Hello%20XL%20Orthopaedics%2C%20I%20would%20like%20to%20seek%20more%20information%20or%20ask%20a%20query%20regarding%20your%20orthopaedic%20implants%20and%20instruments.%20Please%20assist%20me." target="_blank" rel="noopener">Chat on WhatsApp</a>
+          <a class="button button-secondary" href="mailto:unisaket@gmail.com">Send an email</a>
+        </div>
+      </div>
+      <address>
+        <span>OFFICE / FACTORY</span>
+        <strong>F 35 Sector A7 Pocket 2<br>Tronica City, Loni<br>Ghaziabad – 201103</strong>
+        <span>EMAIL</span>
+        <a href="mailto:unisaket@gmail.com">unisaket@gmail.com</a>
+        <a href="mailto:xlortho@yahoo.com">xlortho@yahoo.com</a>
+        <span>PHONE</span>
+        <a href="tel:+919839020190">+91 98390 20190 · WhatsApp</a>
+        <a href="tel:+919415134096">+91 94151 34096</a>
+        <a href="tel:+918318953193">+91 83189 53193</a>
+      </address>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand brand-footer" href="#top"><span class="brand-mark"><span></span></span><span><strong>XL</strong><small>ORTHOPAEDICS</small></span></a>
+    <p>Orthopaedic implants and instrument catalogue.</p>
+    <p>Continue through WhatsApp, email or phone for product enquiries.</p>
+  </footer>
+
+  <dialog class="product-dialog" id="productDialog">
+    <button class="dialog-close" id="closeProduct" aria-label="Close product details">×</button>
+    <div id="productDialogContent"></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
